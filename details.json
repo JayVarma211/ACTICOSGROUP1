@@ -1,0 +1,230 @@
+{
+  "brand": {
+    "name": "Acticos Group",
+    "legalName": "Acticos International Pvt Ltd",
+    "headline": "One group. Multiple possibilities.",
+    "summary": "Three specialized operating companies delivering championship sporting events, enterprise software platforms, and global chemical supply chains.",
+    "locationTagline": "Mumbai / India / Global delivery",
+    "logo": {
+      "file": "assets/logos/acticos-group-pvt-ltd.png",
+      "dimensions": "1406 x 485",
+      "alt": "Acticos Group Pvt Ltd",
+      "usage": "Header and footer brand mark"
+    }
+  },
+  "hero": {
+    "titleLines": ["One group", "Multiple possibilities"],
+    "description": "Three specialized operating companies delivering championship sporting events, enterprise software platforms, and global chemical supply chains."
+  },
+  "divisions": [
+    {
+      "id": "international",
+      "index": "01",
+      "brand": "Acticos International",
+      "title": "International",
+      "shortTagline": "Chemical Supply",
+      "description": "Chemical raw materials, specialty ingredients, pharmaceuticals, personal care and animal nutrition.",
+      "websiteUrl": "https://acticosinternational.com/",
+      "headlineStat": {
+        "value": "24 Countries",
+        "label": "Verified manufacturing & freight sourcing corridors"
+      },
+      "image": {
+        "file": "assets/images/international-lab.jpg",
+        "dimensions": "896 x 1200",
+        "alt": "Precision borosilicate laboratory glassware illuminated by warm golden amber light"
+      },
+      "logo": {
+        "file": "assets/logos/acticos-international.png",
+        "dimensions": "1149 x 390",
+        "alt": "Acticos International logo"
+      },
+      "theme": {
+        "scrimBase": "#0A0704",
+        "wash": "#F7A51B",
+        "accent": "#C8FF63"
+      }
+    },
+    {
+      "id": "infotech",
+      "index": "02",
+      "brand": "Acticos Infotech",
+      "title": "Infotech",
+      "shortTagline": "Digital & Tech",
+      "description": "Web and app development, software solutions, digital marketing and performance ads.",
+      "websiteUrl": "https://acticosinfotech.com/",
+      "headlineStat": {
+        "value": "85+",
+        "label": "Web platforms & custom software systems shipped"
+      },
+      "image": {
+        "file": "assets/images/infotech-office.jpg",
+        "dimensions": "896 x 1200",
+        "alt": "Minimalist software engineering studio with deep cobalt ambient glass reflections"
+      },
+      "logo": {
+        "file": "assets/logos/acticos-infotech.png",
+        "dimensions": "1119 x 381",
+        "alt": "Acticos Infotech logo"
+      },
+      "theme": {
+        "scrimBase": "#04060B",
+        "wash": "#2F6BFF",
+        "accent": "#C8FF63"
+      }
+    },
+    {
+      "id": "sports-events",
+      "index": "03",
+      "brand": "Acticos Sports & Events",
+      "title": "Sports & Events",
+      "shortTagline": "Live Sports",
+      "description": "Cricket tournaments, corporate sports, event management and end-to-end cricket services.",
+      "websiteUrl": "https://acticossportsandevents.com/",
+      "headlineStat": {
+        "value": "120+",
+        "label": "Tournaments & live corporate events executed"
+      },
+      "image": {
+        "file": "assets/images/sports-stadium.jpg",
+        "dimensions": "896 x 1200",
+        "alt": "Floodlit modern cricket stadium pitch during a night tournament"
+      },
+      "logo": {
+        "file": "assets/logos/acticos-sports-events.png",
+        "dimensions": "874 x 251",
+        "alt": "Acticos Sports and Events logo"
+      },
+      "theme": {
+        "scrimBase": "#050706",
+        "wash": "#C8FF63",
+        "accent": "#C8FF63"
+      }
+    }
+  ],
+  "about": {
+    "eyebrow": "The group",
+    "heading": "About Acticos Group",
+    "kicker": "Multi-vertical execution / Governance / Global partnerships",
+    "governancePoints": [
+      "Audited operational processes",
+      "Unified group governance",
+      "Cross-border logistics"
+    ],
+    "lead": "A multi-vertical enterprise driven by innovation, execution and impact. Acticos Group brings together businesses across Sports & Events, Technology & Digital Solutions, and Chemical Distribution to create meaningful opportunities for people, businesses and communities.",
+    "secondary": "Each division operates with specialized leadership, audited operational processes, and dedicated domain talent—backed by unified group governance and cross-border logistics.",
+    "showcase": {
+      "image": "assets/images/group-headquarters.jpg",
+      "dimensions": "1376 x 768",
+      "alt": "Modern architectural atrium of Acticos Group corporate headquarters",
+      "kicker": "Enterprise Operating Model",
+      "title": "Three specialized verticals. One unified standard of delivery."
+    }
+  },
+  "contact": {
+    "eyebrow": "Reach us directly",
+    "heading": "Acticos International Pvt Ltd",
+    "intro": "Direct response from our group leadership and division teams. Tell us what you are building, sourcing or planning.",
+    "phone": "+91 99303 44130",
+    "phoneHref": "tel:+919930344130",
+    "email": "sales@acticosgroup.com",
+    "emailHref": "mailto:sales@acticosgroup.com",
+    "emails": [
+      { "role": "Sales", "address": "sales@acticosgroup.com", "href": "mailto:sales@acticosgroup.com" },
+      { "role": "Support", "address": "support@acticosgroup.com", "href": "mailto:support@acticosgroup.com" },
+      { "role": "HR", "address": "hr@acticosgroup.com", "href": "mailto:hr@acticosgroup.com" }
+    ],
+    "whatsapp": "https://wa.me/919930344130",
+    "offices": [
+      {
+        "title": "Corporate Headquarters",
+        "lines": [
+          "Gokuldas Khimji Bunglow, 1st Floor, Opp Lata Hotel,",
+          "Jethava Nagar, Kandivali West, Mumbai – 400067, Maharashtra, India"
+        ]
+      },
+      {
+        "title": "Regional Office",
+        "lines": [
+          "1708, One World, S.V. Road, Near N.M. High School,",
+          "Malad West, Mumbai – 400064, Maharashtra, India"
+        ]
+      },
+      {
+        "title": "Operations & Administration",
+        "lines": [
+          "410, Sanjar Enclave, Opp PVR Milap Theatre,",
+          "Kandivali West, Mumbai – 400067, Maharashtra, India"
+        ]
+      }
+    ],
+    "form": {
+      "eyebrow": "Project brief",
+      "title": "Send a Project Brief",
+      "subtitle": "Direct response from our leadership and engineering team.",
+      "divisionOptions": [
+        { "value": "group", "label": "Group Partnerships" },
+        { "value": "sports-events", "label": "Sports & Events" },
+        { "value": "infotech", "label": "Infotech" },
+        { "value": "international", "label": "International" }
+      ],
+      "note": "Your details are used only to respond to this enquiry."
+    }
+  },
+  "footer": {
+    "about": "Multi-vertical enterprise uniting Sports & Events, Infotech digital engineering, and International specialty chemical supply.",
+    "copyright": "Acticos Group. All rights reserved.",
+    "verticalLine": "Sports & Events / Infotech / International"
+  },
+  "seo": {
+    "domainPlaceholder": "https://www.acticosgroup.com",
+    "title": "Acticos Group Pvt Ltd | Sports & Events, Infotech & International",
+    "description": "Acticos Group Pvt Ltd: Sports & Events, Infotech digital solutions and International chemical distribution in Mumbai, India. One group. Multiple possibilities.",
+    "canonical": "https://www.acticosgroup.com/",
+    "ogImage": "assets/images/og-image.jpg",
+    "ogImageDimensions": "1200 x 630",
+    "sitemap": "sitemap.xml",
+    "robots": "robots.txt",
+    "manifest": "site.webmanifest",
+    "structuredData": ["Organization", "WebSite", "WebPage", "ItemList"],
+    "icons": [
+      "favicon.ico",
+      "assets/favicon.svg",
+      "assets/icons/favicon-16x16.png",
+      "assets/icons/favicon-32x32.png",
+      "assets/icons/apple-touch-icon.png",
+      "assets/icons/android-chrome-192x192.png",
+      "assets/icons/android-chrome-512x512.png",
+      "assets/icons/maskable-512x512.png"
+    ]
+  },
+  "design": {
+    "colors": {
+      "accent": "#C8FF63",
+      "accentInk": "#527A00",
+      "ink": "#0A0A0A",
+      "paper": "#FAFAFA",
+      "mist": "#737373"
+    },
+    "fonts": [
+      {
+        "family": "DM Sans",
+        "role": "Body",
+        "file": "assets/fonts/dm-sans-latin.woff2",
+        "license": "SIL Open Font License 1.1 — assets/fonts/OFL-DM-Sans.txt"
+      },
+      {
+        "family": "Plus Jakarta Sans",
+        "role": "Display / headings",
+        "file": "assets/fonts/plus-jakarta-sans-latin.woff2",
+        "license": "SIL Open Font License 1.1 — assets/fonts/OFL-Plus-Jakarta-Sans.txt"
+      },
+      {
+        "family": "JetBrains Mono",
+        "role": "Labels / stats / numerals",
+        "file": "assets/fonts/jetbrains-mono-latin.woff2",
+        "license": "SIL Open Font License 1.1 — assets/fonts/OFL-JetBrains-Mono.txt"
+      }
+    ]
+  }
+}

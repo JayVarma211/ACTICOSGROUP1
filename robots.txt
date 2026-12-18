@@ -1,0 +1,15 @@
+# Acticos Group Pvt Ltd — robots.txt
+# Replace https://www.acticosgroup.com with your live domain before launch.
+
+User-agent: *
+Allow: /
+
+# Keep private / build files out of search results
+Disallow: /node_modules/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /README.md
+Disallow: /details.json
+
+# Sitemap
+Sitemap: https://www.acticosgroup.com/sitemap.xml

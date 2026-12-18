@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://www.acticosgroup.com with your live domain before launch. -->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://www.acticosgroup.com/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.acticosgroup.com/assets/images/international-lab.jpg</image:loc>
+      <image:title>Acticos International — specialty chemical distribution</image:title>
+      <image:caption>Precision borosilicate laboratory glassware illuminated by warm golden amber light.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.acticosgroup.com/assets/images/infotech-office.jpg</image:loc>
+      <image:title>Acticos Infotech — software and digital solutions</image:title>
+      <image:caption>Minimalist software engineering studio with deep cobalt ambient glass reflections.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.acticosgroup.com/assets/images/sports-stadium.jpg</image:loc>
+      <image:title>Acticos Sports &amp; Events — cricket tournaments and corporate sports</image:title>
+      <image:caption>Floodlit modern cricket stadium pitch during a night tournament.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.acticosgroup.com/assets/images/group-headquarters.jpg</image:loc>
+      <image:title>Acticos Group corporate headquarters</image:title>
+      <image:caption>Modern architectural atrium of Acticos Group corporate headquarters.</image:caption>
+    </image:image>
+  </url>
+</urlset>
